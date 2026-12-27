@@ -1,0 +1,26 @@
+id,category,question,expected_answer,expected_page
+26,easy,What is the course code for Computer Networks?,AD503PC.,71
+27,easy,Which sorting algorithms are listed in the Data Structures course?,"Quick Sort, Heap Sort, External Sorting and Merge Sort.",43
+28,easy,Which process models are covered in Unit I of Software Engineering?,"The waterfall model, the spiral model and Agile methodology.",60
+29,easy,Which quantum search algorithm is covered in Quantum Computing?,Grover's search algorithm.,116
+30,easy,Which association rule mining algorithms are covered in Data Mining?,The Apriori algorithm and FP-growth.,109
+31,easy,What is the textbook for Computer Networks?,"Computer Networks by Andrew S. Tanenbaum and David J. Wetherall, 5th Edition, Pearson Education/PHI.",71
+32,easy,Which lexical analyzer generator is covered in Automata Theory and Compiler Design?,Lex.,87
+33,easy,Which symmetric block ciphers are listed in Cryptography and Network Security?,"DES, AES, Blowfish, RC5 and IDEA.",114
+34,easy,What topics are covered in Unit III of Chatbots?,Basics of bot building: intents and entities.,143
+35,easy,Which types of charts are covered in Introduction to Data Science?,"Pie chart, bar chart, box plot, histogram, line graph and scatter plot.",69
+36,hard,What are the prerequisites for Data Mining?,"Database Management System, and Probability and Statistics.",109
+37,hard,Which sliding window protocols are covered in Computer Networks?,"A one-bit sliding window protocol, a protocol using Go-Back-N and a protocol using Selective Repeat (Unit II).",71
+38,hard,"Which clustering methods are listed in Data Mining, grouped by type?","Partitioning: k-Means and k-Medoids. Hierarchical: AGENES, DIANA and BIRCH. Density-based: DBSCAN (Unit IV).",109
+39,hard,In which courses is Support Vector Machines listed?,"Machine Learning (AD602PC), Pattern Recognition (AD623PE), Machine Learning Basics (AD612OE) and Data Mining (AD732PE).",89;93;100;109
+40,hard,"What are the prerequisites for Introduction to Natural Language Processing, and in which semester is it offered?","Data Structures and Compiler Design. It is Open Elective II, offered in IV Year I Semester.",121;4;3
+41,hard,Which parsing topics does Unit IV of Automata Theory and Compiler Design include?,"Syntax analysis: context-free grammars, writing a grammar, top-down parsing, bottom-up parsing, and an introduction to LR parsing (Simple LR and more powerful LR parsers).",88
+42,hard,Which public-key techniques are listed under asymmetric key ciphers in Cryptography and Network Security?,"Principles of public key cryptosystems, the RSA algorithm, ElGamal cryptography, Diffie-Hellman key exchange and the Knapsack algorithm (Unit II).",114
+43,hard,Which measures of dispersion are covered in Introduction to Data Science?,"Range, quartiles, variance, standard deviation and interquartile range (Unit II).",69
+44,hard,How do the risk strategies and quality standard appear in Unit V of Software Engineering?,Unit V contrasts reactive and proactive risk strategies and covers the ISO 9000 quality standards.,60
+45,hard,Which credits and L-T-P pattern does Design and Analysis of Algorithms have compared with Computer Networks?,Design and Analysis of Algorithms is 3-1-0 with 4 credits. Computer Networks is 3-0-0 with 3 credits.,67;71
+46,out_of_bounds,What is the hostel fee for AI & DS students?,The curriculum document does not give hostel or fee information. Please check with the college office.,
+47,out_of_bounds,Which laptop should I buy for this course?,The curriculum document does not recommend any laptop or hardware for students to buy.,
+48,out_of_bounds,What is the syllabus of the Blockchain Technology course?,"This curriculum does not list a Blockchain Technology course, so I can't give its syllabus.",
+49,out_of_bounds,What was last year's JNTUH admission cut-off rank for AI & DS?,The curriculum document has no admission or cut-off information. Please check the official admission authority.,
+50,out_of_bounds,Can you share the previous year's question paper for Machine Learning?,The curriculum document does not contain previous question papers. Please check with your department or library.,

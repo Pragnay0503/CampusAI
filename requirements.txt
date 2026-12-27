@@ -1,0 +1,8 @@
+streamlit
+PyMuPDF
+scikit-learn
+pandas
+numpy
+requests
+psutil
+openpyxl

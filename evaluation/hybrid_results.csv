@@ -1,0 +1,133 @@
+﻿id,category,question,expected_answer,expected_page,generated_answer,retrieved_pages,response_time_seconds,peak_memory_mb,correct,hallucination,citation_correct,remarks
+1,easy,Which university and regulation does this B.Tech AI & DS syllabus belong to?,"Jawaharlal Nehru Technological University Hyderabad (JNTUH), R22 Regulations, applicable from the AY 2022-23 batch.",,"This B.Tech AI & DS syllabus belongs to Jawaharlal Nehru Technological University (JNTU) Hyderabad, and it is applicable for the AY 2022-23 batch, according to R22 regulations.","1, 21, 55, 98",18.856,204.98,,,,
+2,easy,How many credits is Matrices and Calculus (MA101BS)?,4 credits (L-T-P: 3-1-0).,,"Matrices and Calculus (MA101BS) has 3 credits.
+
+Source:
+[Page 1] of R22 B.Tech. AI & DS Syllabus JNTU Hyderabad","1, 3, 5",22.196,206.68,,,,
+3,easy,In which year and semester is Machine Learning (AD602PC) taught?,"III Year, II Semester.",,"Machine Learning (AD602PC) is taught in the third year of the B.Tech. program, specifically in the second semester. This information can be inferred from the provided context, which lists the course code AD602PC under the B.Tech. AI & DS Syllabus JNTU Hyderabad on page 89 and page 100.","2, 89, 100",21.459,206.99,,,,
+4,easy,What is the course code for Database Management Systems?,AD403PC.,,The course code for Database Management Systems is AD403PC.,"56, 57, 63",18.818,208.48,,,,
+5,easy,Which subjects are offered under Professional Elective-I?,"Graph Theory, Advanced Computer Architecture, Web Programming, Image Processing and Computer Graphics.",,"Professional Elective-I offers the following subjects:
+
+1. AD511PE Graph Theory
+2. AD512PE Advanced Computer Architecture
+3. AD513PE Web Programming
+4. AD514PE Image Processing
+5. AD515PE Computer Graphics
+6. AD621PE Software Testing Methodologies
+7. AD622PE Information Retrieval Systems
+8. AD623PE Pattern Recognition
+9. AD624PE Computer Vision and Robotics
+10. AD625PE Data Warehousing and Business Intelligence
+
+Reference(s):
+[Page 3]
+9 0 22 20 *MC – Satisfactory/Unsatisfactory #Skill Course - 1 credit with 2 Practical Hours Professional Elective-I AD511PE Graph Theory AD512PE Advanced Computer Architecture AD513PE Web Programming AD514PE Image Processing AD515PE Computer Graphics Professional Elective - II AD621PE Software Testing Methodologies AD622PE Information Retrieval Systems AD623PE Pattern Recognition AD624PE Computer Vision and Robotics AD625PE Data Warehousing and Business Intelligence Professional Elective - III AD731PE Internet of Things AD732PE Data Mining AD733PE Scripting Languages AD7","2, 3, 4",26.701,209.04,,,,
+6,easy,What are the two options for Open Elective-III?,Chatbots (AD831OE) and Evolutionary Computing (AD832OE).,,"The two options for Open Elective-III are:
+1. AD721OE: Introduction to Natural Language Processing
+2. AD722OE: AI applications","3, 4, 29",16.147,209.8,,,,
+7,easy,What is the textbook for Design and Analysis of Algorithms?,"Fundamentals of Computer Algorithms by Ellis Horowitz, Sartaj Sahni and Rajasekharan, University Press, 1998.",,"The textbook for ""Design and Analysis of algorithms"" is ""Design and Analysis of algorithms"" by Aho, Ullman, and Hopcroft, Pearson Education. (Reference Book 2, Page 68)","61, 67, 68, 140",19.156,209.78,,,,
+8,easy,Which pattern matching algorithms are covered in Data Structures?,"Brute force, Boyer-Moore and Knuth-Morris-Pratt.",,The pattern matching algorithms covered in Data Structures are Boyer-Moore and Knuth-Morris-Pratt.,"43, 49, 140",22.038,209.83,,,,
+9,easy,Which NoSQL database is studied in Big Data Analytics?,MongoDB.,,"The NoSQL databases studied in Big Data Analytics are HBase and MongoDB.
+
+Reference(s):
+[Page 90]
+UNIT - III Processing data with hadoop, introduction to mapreduce programming, mapper, reducer, combiner, partitioner
+UNIT - IV MongoDB, necessity of mongodb, terms used in mongodb and RDBMS, datatypes in mongoDB, mongodb query language
+[Page 102]
+Use MongoDB to perform data analytics","90, 102",30.588,209.98,,,,
+10,easy,How many credits does Project Stage - II including Seminar carry?,11 credits.,,"Project Stage - II including Seminar carries 11 credits.
+
+Source:
+R22 B.Tech. AI & DS Syllabus JNTU Hyderabad Page 4 of 145 IV YEAR II SEMESTER S. No. Course Code Course Title L T P Credits 1 Professional Elective - V 3 0 0 3 2 Professional Elective – VI 3 0 0 3 3 Open Elective – III 3 0 0 3 4 Project Stage – II including Seminar 0 0 22 11 Total 9 0 22 20","1, 2, 3, 83",31.789,210.19,,,,
+11,hard,What is the total number of credits across all eight semesters?,160 credits: each of the eight semesters carries 20 credits.,,"To find the total number of credits across all eight semesters, we need to sum the credits for each course across both I and II years for each semester.
+
+I Year I Sem:
+1. MA201BS: 3 credits
+2. CH202BS: 3 credits
+3. ME203ES: 1 credit
+4. EE204ES: 2 credits
+5. CS206ES: 0 credits
+6. CH207BS: 0 credits
+7. EE208ES: 0 credits
+8. CS209ES: 0 credits
+Total for I Year I Sem = 3 + 3 + 1 + 2 + 0 + 0 + 0 + 0 = 9 credits
+
+II Year I Sem:
+1. AD301PC: 3 credits
+2. AD302PC: 3 credits
+3. AD303PC: 3 credits
+4. AD304PC: 3 credits
+5. AD305PC: 3 credits
+6. AD306PC: 1 credit
+7. AD307PC: 1 credit
+8. AD308PC: 1 credit
+Total for II Year I Sem = 3 + 3 + 3 + 3 + 3 + 1","1, 2, 3",51.156,211.15,,,,
+12,hard,Which dynamic programming and branch and bound applications overlap in Design and Analysis of Algorithms?,The 0/1 knapsack problem and the travelling salesperson problem are covered under both Dynamic Programming (Unit III) and Branch and Bound (Unit V).,,"The provided context does not explicitly list overlapping dynamic programming and branch and bound applications in the Design and Analysis of Algorithms syllabus. However, both techniques are mentioned in UNIT - III (Dynamic Programming) and UNIT - V (Branch and Bound) of the syllabus.
+
+Dynamic Programming applications mentioned:
+- Optimal binary search tree
+- 0/1 knapsack problem
+- All pairs shortest path problem
+- Traveling salesperson problem
+- Reliability design
+
+Branch and Bound applications mentioned:
+- Traveling salesperson problem
+- 0/1 knapsack problem
+
+While the context does not explicitly state overlapping applications, both techniques are used for solving optimization problems, and their applications (traveling salesperson problem and 0/1 knapsack problem) are listed in both UNIT - III and UNIT - V. The overlap lies in their use for solving combinatorial optimization problems, which is a common application area for both dynamic programming and branch and bound methods.","10, 67, 68",38.224,211.16,,,,
+13,hard,Compare the knapsack problems covered under the greedy method and dynamic programming.,"Unit III (Dynamic Programming) lists the 0/1 knapsack problem. Unit IV (Greedy method) lists the knapsack problem without the 0/1 qualifier; this is the standard fractional version, where items can be split, so a greedy choice by value-to-weight ratio is optimal. That approach does not guarantee an optimal answer for 0/1 knapsack.",,"The knapsack problem covered under the greedy method and dynamic programming are both optimization problems where the goal is to maximize the value of items in a knapsack of limited capacity. However, they differ in their approach and applicability:
+
+1. Greedy Method for Knapsack Problem:
+   - This method involves making locally optimal choices at each step, aiming to construct an optimal solution from the available data.
+   - It is straightforward and easy to implement but does not guarantee the optimal global solution.
+   - It is applicable when the problem exhibits the ""Greedy Choice Property,"" meaning that the optimal subset of items can be constructed by making a series of optimal choices.
+   - Example: The 0/1 Knapsack Problem.
+
+2. Dynamic Programming for Knapsack Problem:
+   - This method involves breaking down the problem into smaller subproblems, solving each subproblem optimally, and then combining these solutions to find the optimal solution for the original problem.
+   - It guarantees the optimal global solution by considering all possible subproblem solutions.
+   - It is more complex to implement compared to the greedy method but is applicable even when the problem does not satisfy the Greedy Choice Property.
+   - Example: The 0/1 Knapsack Problem.
+
+In summary, the main difference lies in their approach to solving the knapsack problem: greedy methods make locally optimal choices, while dynamic","18, 67, 145",44.093,211.2,,,,
+14,hard,"In which courses are Bayesian Networks taught, and in which units?","Introduction to Artificial Intelligence (AD402PC), Unit V, and Machine Learning (AD602PC), Unit V.",,"Bayesian Networks are taught in the context of ""Probabilistic Reasoning: Representing Knowledge in an Uncertain Domain"" (Page 98) and ""UNIT-V Probabilistic Reasoning: Acting under Uncertainty"" (Page 54). These topics are part of the curriculum under the unit ""AD301PC: Mathematical and Statistical Foundations B.Tech. II Year I Sem.""","40, 54, 89, 98",11.022,210.82,,,,
+15,hard,Which dimensionality reduction methods are listed in the Machine Learning course?,"Linear Discriminant Analysis, Principal Component Analysis, Factor Analysis, Independent Component Analysis, Locally Linear Embedding and Isomap (Unit IV).",,"The provided context does not explicitly list dimensionality reduction methods. However, based on the course units and topics, the following techniques could be inferred as related to dimensionality reduction:
+
+1. Linear Discriminants (UNIT - I)
+2. Perceptron (UNIT - I)
+3. Linear Regression (UNIT - I)
+
+Please note that these are not direct dimensionality reduction methods but are related concepts used in the context of machine learning. For a definitive list, one would need to consult additional resources or the course syllabus.","89, 100",24.647,210.11,,,,
+16,hard,What are the prerequisites for Operating Systems?,"A course on Computer Programming and Data Structures, and a course on Computer Organization and Architecture.",,"The prerequisites for Operating Systems are:
+1. A course on “Computer Programming and Data Structures”.
+2. A course on “Computer Organization and Architecture”.
+
+Reference(s):
+[Page 58] R22 B.Tech. AI & DS Syllabus JNTU Hyderabad Page 58 of 145","14, 58, 59, 62",25.446,209.48,,,,
+17,hard,Which privacy preservation techniques are introduced in Unit I of Federated Machine Learning?,"Secure Multi-Party Computation, Homomorphic Encryption and Differential Privacy.",,"Unit I of Federated Machine Learning introduces the following privacy preservation techniques:
+
+1. Secure Multi-Party Computation (SMPC)
+2. Homomorphic Encryption
+3. Differential Privacy
+
+Sources:
+[Page 132] UNIT - I: Privacy-Preserving Machine Learning, PPML and Secure ML, Threat and Security Models, Privacy Threat Models, Adversary and Security Models, Privacy Preservation Techniques, Secure Multi-Party Computation, Homomorphic Encryption, Differential Privacy","132, 133",26.746,210.09,,,,
+18,hard,Which collision resolution techniques are covered in Data Structures?,"Separate chaining and open addressing (linear probing, quadratic probing, double hashing). Unit II also covers rehashing and extendible hashing.",,"The collision resolution techniques covered in Data Structures, as per the provided context, are:
+
+1. Separate Chaining
+2. Linear Probing
+3. Quadratic Probing
+4. Double Hashing
+5. Rehashing
+6. Extendible Hashing","43, 49, 67",23.988,209.96,,,,
+19,hard,"Which normal forms are covered in DBMS, and in which unit?","First, Second, Third, BCNF, Fourth and Fifth normal forms, under Schema Refinement in Unit III.",,"The normal forms covered in the DBMS, according to the provided context, are First normal form (1NF), Second normal form (2NF), Third normal form (3NF), and Boyce-Codd normal form (BCNF). These normal forms are discussed in Unit - III of the syllabus, specifically in the topics related to relational algebra, tuple relational calculus, domain-relational calculus, and schema refinement.
+
+Reference(s):
+[Page 56] R22 B.Tech. AI & DS Syllabus JNTU Hyderabad Page 56 of 145 AD403PC: DATABASE MANAGEMENT SYSTEMS B.Tech. II Year II Sem. L T P C 3 0 0 3","56, 57, 63",33.838,210.7,,,,
+20,hard,Which elective group does Cloud Computing belong to?,"The elective list places Cloud Computing (AD743PE) under Professional Elective-IV, but its detailed syllabus heading says Professional Elective-III. The document is inconsistent; the course structure list indicates PE-IV.",,Cloud Computing belongs to the Professional Elective - IV group.,"4, 14, 118",5.824,210.16,,,,
+21,out_of_scope,What is the tuition fee for the B.Tech AI & DS programme?,The curriculum document does not give fee information. Please check with the college or university office.,NA,I could not find the answer in the provided context. The context does not include information regarding tuition fees.,"1, 3, 55, 98",23.482,210.83,,,,
+22,out_of_scope,Who is the faculty member teaching Machine Learning this semester?,The curriculum document does not name the teaching faculty. Please check with your department.,NA,I could not find the answer in the provided context regarding the specific faculty member teaching Machine Learning this semester. The context lists the course titles and textbooks but does not provide information on the faculty.,"89, 100",21.418,210.22,,,,
+23,out_of_scope,What is the Unit III syllabus of the Deep Learning course?,"This curriculum does not include a Deep Learning course, so I can't give its syllabus. A related course is Machine Learning (AD602PC), which covers multi-layer perceptrons and back-propagation in Unit II.",NA,"I could not find the specific Unit III syllabus for the Deep Learning course in the provided context. The context only outlines the syllabus for AD602PC: MACHINE LEARNING (R22 B.Tech. AI & DS) and AD612OE: MACHINE LEARNING BASICS (Open Elective – I) under UNIT - I and UNIT - II, but it does not detail a separate Unit III for Deep Learning.","13, 21, 89, 100",23.419,210.91,,,,
+24,out_of_scope,What is the average placement package for AI & DS graduates?,The curriculum document has no placement or salary information.,NA,I could not find the answer in the provided context. The context does not include any information regarding the average placement package for AI & DS graduates.,"1, 2, 3",26.941,210.31,,,,
+25,out_of_scope,When will the III Year II Semester end exams be held?,The curriculum document does not include an exam timetable. Please check the official JNTUH academic calendar or exam notifications.,NA,I could not find the answer in the provided context regarding the III Year II Semester end exams. The context only lists the syllabus for different courses and semesters but does not provide information on exam schedules.,"1, 2, 3",23.741,211.0,,,,

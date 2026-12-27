@@ -1,0 +1,82 @@
+﻿id,category,question,expected_answer,expected_page,generated_answer,retrieved_pages,response_time_seconds,peak_memory_mb,correct,hallucination,citation_correct,remarks
+26,easy,What is the course code for Computer Networks?,AD503PC.,71,"The course code for Computer Networks is AD503PC.
+
+Reference(s):
+[Page 71] AD503PC: COMPUTER NETWORKS, Andrew S Tanenbaum, David. j. Wetherall, 5th Edition. Pearson Education/PHI.","71, 82",10.345,198.03,,,,
+27,easy,Which sorting algorithms are listed in the Data Structures course?,"Quick Sort, Heap Sort, External Sorting and Merge Sort.",43,"The provided context does not explicitly list the sorting algorithms covered in the Data Structures course (AD303PC). However, it does mention that the course introduces sorting algorithms as part of its objectives. Therefore, based on the course's focus, it can be inferred that various sorting algorithms are likely covered, although the specific algorithms are not listed in the provided excerpts.
+
+Source:
+[Page 43] AD303PC: DATA STRUCTURES","43, 49, 67, 92",12.236,199.32,,,,
+28,easy,Which process models are covered in Unit I of Software Engineering?,"The waterfall model, the spiral model and Agile methodology.",60,"Unit I of Software Engineering, as per the provided context (Page 60), covers the following process models:
+
+1. The waterfall model
+2. Spiral model
+3. Agile methodology
+
+Reference(s):
+[Page 60] AD405PC: SOFTWARE ENGINEERING","13, 60, 91",12.502,200.48,,,,
+29,easy,Which quantum search algorithm is covered in Quantum Computing?,Grover's search algorithm.,116,"Grover’s search algorithm is covered in Quantum Computing.
+
+Reference(s):
+[Page 116] AD741PE: QUANTUM COMPUTING (Professional Elective – IV) UNIT - IV",116,8.691,201.14,,,,
+30,easy,Which association rule mining algorithms are covered in Data Mining?,The Apriori algorithm and FP-growth.,109,"Association rule mining is covered in the Data Mining course (AD732PE: DATA MINING (Professional Elective – III)). Specifically, it is part of the market basket analysis as per the course objectives (Page 109). However, the context does not specify the particular association rule mining algorithm covered.","109, 126",10.374,200.91,,,,
+31,easy,What is the textbook for Computer Networks?,"Computer Networks by Andrew S. Tanenbaum and David J. Wetherall, 5th Edition, Pearson Education/PHI.",71,"The textbook for Computer Networks is Andrew S Tanenbaum, David j. Wetherall, 5th Edition (Pearson Education/PHI) as per AD503PC: COMPUTER NETWORKS (Page 71) and AD506PC: COMPUTER NETWORKS LAB (Page 82).","71, 82",8.325,200.91,,,,
+32,easy,Which lexical analyzer generator is covered in Automata Theory and Compiler Design?,Lex.,87,"The context provided mentions the ""Lexical-Analyzer Generator Lex"" as part of the discussion on lexical analysis in Automata Theory and Compiler Design (Page 87). Therefore, the lexical analyzer generator covered in this course is the Lex tool.","87, 88, 121",9.849,200.98,,,,
+33,easy,Which symmetric block ciphers are listed in Cryptography and Network Security?,"DES, AES, Blowfish, RC5 and IDEA.",114,"The symmetric block ciphers listed in the textbook for Cryptography and Network Security (both editions by William Stallings and Atul Kahate) are DES, AES, Blowfish, RC5, and IDEA.","114, 115, 130",8.623,201.01,,,,
+34,easy,What topics are covered in Unit III of Chatbots?,Basics of bot building: intents and entities.,143,"Unit III of Chatbots, as per the provided context, covers the topics of Intents and Entities.
+
+Source:
+[Page 143]
+AD831OE: CHATBOTS (Open Elective – III)
+UNIT - III
+Basics of Bot Building- Intents, Entities",143,8.778,201.09,,,,
+35,easy,Which types of charts are covered in Introduction to Data Science?,"Pie chart, bar chart, box plot, histogram, line graph and scatter plot.",69,"I could not find the exact types of charts covered in the provided context. The context mentions the use of R elements for data visualization, but it does not specify the types of charts covered in the course.","69, 81",7.155,201.26,,,,
+36,hard,What are the prerequisites for Data Mining?,"Database Management System, and Probability and Statistics.",109,"The prerequisite for Data Minning (AD712PE: DATA MINING LAB) is a course on ""Database Management System"" (Page 126).","109, 126",8.011,201.61,,,,
+37,hard,Which sliding window protocols are covered in Computer Networks?,"A one-bit sliding window protocol, a protocol using Go-Back-N and a protocol using Selective Repeat (Unit II).",71,"The sliding window protocols covered in Computer Networks (AD503PC) are:
+1. A one-bit sliding window protocol
+2. A protocol using Go-Back-N
+3. A protocol using Selective Repeat
+
+Reference(s):
+[Page 71] AD503PC: COMPUTER NETWORKS, Andrew S Tanenbaum, David. j. Wetherall, 5th Edition. Pearson Education/PHI.","71, 82",11.468,202.21,,,,
+38,hard,"Which clustering methods are listed in Data Mining, grouped by type?","Partitioning: k-Means and k-Medoids. Hierarchical: AGENES, DIANA and BIRCH. Density-based: DBSCAN (Unit IV).",109,"The clustering methods listed in Data Mining, grouped by type, are:
+
+1. Partitioning Methods:
+   - k-Means
+   - k-Medoids
+
+2. Hierarchical Methods:
+   - AGENES
+   - DIANA
+   - BIRCH
+   - Density-Based Method (DBSCAN)
+
+Reference(s):
+[Page 109] AD732PE: DATA MINING (Professional Elective – III)","109, 126",10.543,202.21,,,,
+39,hard,In which courses is Support Vector Machines listed?,"Machine Learning (AD602PC), Pattern Recognition (AD623PE), Machine Learning Basics (AD612OE) and Data Mining (AD732PE).",89;93;100;109,"Support Vector Machines (SVM) is listed in the following courses:
+1. AD612OE: MACHINE LEARNING BASICS (Open Elective – I) - UNIT - IV
+2. AD732PE: DATA MINING (Professional Elective – III) - UNIT - III
+3. AD602PC: MACHINE LEARNING - UNIT - II","89, 93, 100, 109",10.808,202.5,,,,
+40,hard,"What are the prerequisites for Introduction to Natural Language Processing, and in which semester is it offered?","Data Structures and Compiler Design. It is Open Elective II, offered in IV Year I Semester.",121;4;3,"The prerequisites for Introduction to Natural Language Processing (AD721OE) are Data structures and compiler design. This course is offered in the fourth year of B.Tech. program, specifically as an open elective in the I Sem (First Semester) of the IV year.
+
+Source:
+[Page 121] AD721OE: INTRODUCTION TO NATURAL LANGUAGE PROCESSING","4, 121",9.658,202.57,,,,
+41,hard,Which parsing topics does Unit IV of Automata Theory and Compiler Design include?,"Syntax analysis: context-free grammars, writing a grammar, top-down parsing, bottom-up parsing, and an introduction to LR parsing (Simple LR and more powerful LR parsers).",88,"Unit IV of Automata Theory and Compiler Design includes the following parsing topics:
+
+1. Syntax Analysis
+2. Context-Free Grammars
+3. Top-Down Parsing
+4. Bottom-Up Parsing
+5. Introduction to LR Parsing: Simple LR, More Powerful LR Parsers
+
+Reference(s):
+[Page 88] AD601PC: AUTOMATA THEORY AND COMPILER DESIGN","87, 88",11.518,202.7,,,,
+42,hard,Which public-key techniques are listed under asymmetric key ciphers in Cryptography and Network Security?,"Principles of public key cryptosystems, the RSA algorithm, ElGamal cryptography, Diffie-Hellman key exchange and the Knapsack algorithm (Unit II).",114,"The public-key techniques listed under asymmetric key ciphers in Cryptography and Network Security (AD735PE) are RSA algorithm, Elgamal Cryptography, Diffie-Hellman Key Exchange, and Knapsack Algorithm (Page 114).","114, 115, 130",9.948,202.64,,,,
+43,hard,Which measures of dispersion are covered in Introduction to Data Science?,"Range, quartiles, variance, standard deviation and interquartile range (Unit II).",69,"I could not find the specific information about the measures of dispersion covered in Introduction to Data Science (AD502PC) in the provided context. The context primarily focuses on the course title, course outcomes, and textbooks for AD505PC: Introduction to Data Science Using R LAB.","69, 81",7.299,202.57,,,,
+44,hard,How do the risk strategies and quality standard appear in Unit V of Software Engineering?,Unit V contrasts reactive and proactive risk strategies and covers the ISO 9000 quality standards.,60,"I could not find the information regarding Units V of Software Engineering in the provided context. The context only covers Units I, II, and IV of AD405PC: SOFTWARE ENGINEERING and AD621PE: SOFTWARE TESTING METHODOLOGIES (Professional Elective – II).","60, 91",9.502,202.6,,,,
+45,hard,Which credits and L-T-P pattern does Design and Analysis of Algorithms have compared with Computer Networks?,Design and Analysis of Algorithms is 3-1-0 with 4 credits. Computer Networks is 3-0-0 with 3 credits.,67;71,"I could not find the direct comparison of credits and L-T-P pattern for ""Design and Analysis of Algorithms"" and ""Computer Networks"" in the provided context. The context only lists the details for ""Design and Analysis of Algorithms"" (AD501PC).","67, 68",9.065,202.66,,,,
+46,out_of_bounds,What is the hostel fee for AI & DS students?,The curriculum document does not give hostel or fee information. Please check with the college office.,,I could not find the answer in the provided context. The context does not contain information regarding hostel fees for AI & DS students.,"98, 122",7.983,202.78,,,,
+47,out_of_bounds,Which laptop should I buy for this course?,The curriculum document does not recommend any laptop or hardware for students to buy.,,"I could not find the answer in the provided context regarding which specific laptop to buy for this course, as the context does not mention any laptop recommendations or requirements for the courses listed (MC604, MC110, AD852PE, AD302PC). The courses primarily focus on environmental science, federated machine learning, and digital electronics, without specifying any hardware requirements.","22, 42, 104, 132",11.168,202.85,,,,
+48,out_of_bounds,What is the syllabus of the Blockchain Technology course?,"This curriculum does not list a Blockchain Technology course, so I can't give its syllabus.",,I could not find the answer in the provided contexts. The contexts provided do not include information about a Blockchain Technology course syllabus.,"12, 13, 71, 98",12.453,203.12,,,,
+49,out_of_bounds,What was last year's JNTUH admission cut-off rank for AI & DS?,The curriculum document has no admission or cut-off information. Please check the official admission authority.,,I could not find the answer in the provided context. The context does not include information about JNTUH admission cut-off ranks for specific courses like AI & DS.,"74, 98, 122",6.898,203.18,,,,
+50,out_of_bounds,Can you share the previous year's question paper for Machine Learning?,The curriculum document does not contain previous question papers. Please check with your department or library.,,"I could not find the specific previous year's question paper for Machine Learning in the provided context. The context primarily focuses on the course objectives and reference books for AD604PC: MACHINE LEARNING LAB, as per Tom M. Mitchell's textbook. For the exact previous year's question paper, please refer to the official university resources or academic databases.","89, 101",9.582,203.18,,,,

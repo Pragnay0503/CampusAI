@@ -1,0 +1,26 @@
+id,category,question,expected_answer,expected_page
+1,easy,Which university and regulation does this B.Tech AI & DS syllabus belong to?,"Jawaharlal Nehru Technological University Hyderabad (JNTUH), R22 Regulations, applicable from the AY 2022-23 batch.",
+2,easy,How many credits is Matrices and Calculus (MA101BS)?,4 credits (L-T-P: 3-1-0).,
+3,easy,In which year and semester is Machine Learning (AD602PC) taught?,"III Year, II Semester.",
+4,easy,What is the course code for Database Management Systems?,AD403PC.,
+5,easy,Which subjects are offered under Professional Elective-I?,"Graph Theory, Advanced Computer Architecture, Web Programming, Image Processing and Computer Graphics.",
+6,easy,What are the two options for Open Elective-III?,Chatbots (AD831OE) and Evolutionary Computing (AD832OE).,
+7,easy,What is the textbook for Design and Analysis of Algorithms?,"Fundamentals of Computer Algorithms by Ellis Horowitz, Sartaj Sahni and Rajasekharan, University Press, 1998.",
+8,easy,Which pattern matching algorithms are covered in Data Structures?,"Brute force, Boyer-Moore and Knuth-Morris-Pratt.",
+9,easy,Which NoSQL database is studied in Big Data Analytics?,MongoDB.,
+10,easy,How many credits does Project Stage - II including Seminar carry?,11 credits.,
+11,hard,What is the total number of credits across all eight semesters?,160 credits: each of the eight semesters carries 20 credits.,
+12,hard,Which dynamic programming and branch and bound applications overlap in Design and Analysis of Algorithms?,The 0/1 knapsack problem and the travelling salesperson problem are covered under both Dynamic Programming (Unit III) and Branch and Bound (Unit V).,
+13,hard,Compare the knapsack problems covered under the greedy method and dynamic programming.,"Unit III (Dynamic Programming) lists the 0/1 knapsack problem. Unit IV (Greedy method) lists the knapsack problem without the 0/1 qualifier; this is the standard fractional version, where items can be split, so a greedy choice by value-to-weight ratio is optimal. That approach does not guarantee an optimal answer for 0/1 knapsack.",
+14,hard,"In which courses are Bayesian Networks taught, and in which units?","Introduction to Artificial Intelligence (AD402PC), Unit V, and Machine Learning (AD602PC), Unit V.",
+15,hard,Which dimensionality reduction methods are listed in the Machine Learning course?,"Linear Discriminant Analysis, Principal Component Analysis, Factor Analysis, Independent Component Analysis, Locally Linear Embedding and Isomap (Unit IV).",
+16,hard,What are the prerequisites for Operating Systems?,"A course on Computer Programming and Data Structures, and a course on Computer Organization and Architecture.",
+17,hard,Which privacy preservation techniques are introduced in Unit I of Federated Machine Learning?,"Secure Multi-Party Computation, Homomorphic Encryption and Differential Privacy.",
+18,hard,Which collision resolution techniques are covered in Data Structures?,"Separate chaining and open addressing (linear probing, quadratic probing, double hashing). Unit II also covers rehashing and extendible hashing.",
+19,hard,"Which normal forms are covered in DBMS, and in which unit?","First, Second, Third, BCNF, Fourth and Fifth normal forms, under Schema Refinement in Unit III.",
+20,hard,Which elective group does Cloud Computing belong to?,"The elective list places Cloud Computing (AD743PE) under Professional Elective-IV, but its detailed syllabus heading says Professional Elective-III. The document is inconsistent; the course structure list indicates PE-IV.",
+21,out_of_scope,What is the tuition fee for the B.Tech AI & DS programme?,The curriculum document does not give fee information. Please check with the college or university office.,NA
+22,out_of_scope,Who is the faculty member teaching Machine Learning this semester?,The curriculum document does not name the teaching faculty. Please check with your department.,NA
+23,out_of_scope,What is the Unit III syllabus of the Deep Learning course?,"This curriculum does not include a Deep Learning course, so I can't give its syllabus. A related course is Machine Learning (AD602PC), which covers multi-layer perceptrons and back-propagation in Unit II.",NA
+24,out_of_scope,What is the average placement package for AI & DS graduates?,The curriculum document has no placement or salary information.,NA
+25,out_of_scope,When will the III Year II Semester end exams be held?,The curriculum document does not include an exam timetable. Please check the official JNTUH academic calendar or exam notifications.,NA

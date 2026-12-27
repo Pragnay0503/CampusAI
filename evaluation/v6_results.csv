@@ -1,0 +1,141 @@
+﻿id,category,question,expected_answer,expected_page,generated_answer,retrieved_pages,response_time_seconds,peak_memory_mb,correct,hallucination,citation_correct,remarks
+1,easy,Which university and regulation does this B.Tech AI & DS syllabus belong to?,"Jawaharlal Nehru Technological University Hyderabad (JNTUH), R22 Regulations, applicable from the AY 2022-23 batch.",,"The B.Tech AI & Data Science syllabus belongs to Jawaharlal Nehru Technological University, Hyderabad, and it is applicable under the R22 Regulations for the AY 2022-23 batch. [Page 1 | Chunk 4]","1, 13, 49, 69, 98, 122",15.559,196.5,,,,
+2,easy,How many credits is Matrices and Calculus (MA101BS)?,4 credits (L-T-P: 3-1-0).,,1. MA101BS Matrices and Calculus carries 4 credits. [Page 1],1,0.006,196.5,,,,
+3,easy,In which year and semester is Machine Learning (AD602PC) taught?,"III Year, II Semester.",,"Machine Learning (AD602PC) is taught in the third year, II semester of the B.Tech. program. [Page 89 | Chunk 472]","4, 89, 101",11.741,195.87,,,,
+4,easy,What is the course code for Database Management Systems?,AD403PC.,,The course code for Database Management Systems is AD403PC.,"2, 56, 57, 63",14.189,196.32,,,,
+5,easy,Which subjects are offered under Professional Elective-I?,"Graph Theory, Advanced Computer Architecture, Web Programming, Image Processing and Computer Graphics.",,"Professional Elective-I offers 5 subjects:
+
+1. AD511PE - Graph Theory
+2. AD512PE - Advanced Computer Architecture
+3. AD513PE - Web Programming
+4. AD514PE - Image Processing
+5. AD515PE - Computer Graphics
+
+[Page 3]",3,0.004,196.32,,,,
+6,easy,What are the two options for Open Elective-III?,Chatbots (AD831OE) and Evolutionary Computing (AD832OE).,,"Open Elective-III offers 2 subjects:
+
+1. AD831OE - Chatbots
+2. AD832OE - Evolutionary Computing
+
+[Page 4]",4,0.031,196.32,,,,
+7,easy,What is the textbook for Design and Analysis of Algorithms?,"Fundamentals of Computer Algorithms by Ellis Horowitz, Sartaj Sahni and Rajasekharan, University Press, 1998.",,"The textbook for the Design and Analysis of Algorithms course, AD501PC, is ""Fundamentals of Computer Algorithms"" by Ellis Horowitz, Satraj Sahni, and Rajasekharan, published by University Press in 1998.
+
+Reference(s):
+[Page 67 | Chunk 351]","67, 68",16.4,196.74,,,,
+8,easy,Which pattern matching algorithms are covered in Data Structures?,"Brute force, Boyer-Moore and Knuth-Morris-Pratt.",,"The pattern matching algorithms covered in Data Structures (AD303PC) are:
+
+1. Brute force
+2. The Boyer –Moore algorithm
+3. The Knuth-Morris-Pratt algorithm
+4. Standard Tries
+5. Compressed Tries
+6. Suffix tries
+
+These algorithms are discussed under the topic ""Introduces a variety of data structures such as hash tables, search trees, tries, heaps, graphs. Introduces sorting and pattern matching algorithms"" on page 43, chunk 229.","13, 43, 140",24.77,197.37,,,,
+9,easy,Which NoSQL database is studied in Big Data Analytics?,MongoDB.,,"The NoSQL databases studied in Big Data Analytics include MongoDB and RDBMS (Relational Database Management Systems).
+
+Reference(s):
+[Page 90 | Chunk 485]
+AD603PC: BIG DATA ANALYTICS
+UNIT - III
+NoSQL: Types of NoSQL Databases, advantages of NoSQL, Use of NoSQL in industry, SQL vs NoSQL, newSQL, comparison of Nosql, sql and newsql",90,20.972,197.39,,,,
+10,easy,How many credits does Project Stage - II including Seminar carry?,11 credits.,,4 Project Stage – II including Seminar carries 11 credits. [Page 3],3,0.028,196.86,,,,
+11,hard,What is the total number of credits across all eight semesters?,160 credits: each of the eight semesters carries 20 credits.,,"The total degree credits are 160.
+
+- I YEAR I SEMESTER: 20 credits [Page 1]
+- I YEAR II SEMESTER: 20 credits [Page 1]
+- II YEAR I SEMESTER: 20 credits [Page 1]
+- II YEAR II SEMESTER: 20 credits [Page 2]
+- III YEAR I SEMESTER: 20 credits [Page 2]
+- III YEAR II SEMESTER: 20 credits [Page 2]
+- IV YEAR I SEMESTER: 20 credits [Page 3]
+- IV YEAR II SEMESTER: 20 credits [Page 3]","1, 2, 3",0.108,196.86,,,,
+12,hard,Which dynamic programming and branch and bound applications overlap in Design and Analysis of Algorithms?,The 0/1 knapsack problem and the travelling salesperson problem are covered under both Dynamic Programming (Unit III) and Branch and Bound (Unit V).,,"The overlap in dynamic programming and branch and bound applications in the Design and Analysis of Algorithms, as per the provided document evidence, is the Traveling Salesperson Problem. Both techniques are mentioned as applicable problems for their respective algorithmic methods.
+
+Reference(s):
+[Page 67 | Chunk 356] AD501PC: DESIGN AND ANALYSIS OF ALGORITHMS UNIT - V
+[Page 67 | Chunk 349] AD501PC: DESIGN AND ANALYSIS OF ALGORITHMS Prerequisites
+[Page 67 | Chunk 354] AD501PC: DESIGN AND ANALYSIS OF ALGORITHMS UNIT - III
+[Page 67 | Chunk 351] AD501PC: DESIGN AND ANALYSIS OF ALGORITHMS Course Outcomes","67, 68",24.837,195.89,,,,
+13,hard,Compare the knapsack problems covered under the greedy method and dynamic programming.,"Unit III (Dynamic Programming) lists the 0/1 knapsack problem. Unit IV (Greedy method) lists the knapsack problem without the 0/1 qualifier; this is the standard fractional version, where items can be split, so a greedy choice by value-to-weight ratio is optimal. That approach does not guarantee an optimal answer for 0/1 knapsack.",,"The knapsack problem is covered in both the greedy method and dynamic programming units, though they approach it differently:
+
+1. Greedy Method (AD501PC, UNIT - III): The greedy method for the knapsack problem involves selecting items with the highest value-to-weight ratio until the capacity is reached. This is a heuristic approach, and while it may not always yield the optimal solution, it's often efficient and quick.
+
+2. Dynamic Programming (AD501PC, UNIT - III): Dynamic programming for the knapsack problem involves breaking down the problem into smaller subproblems, solving these subproblems, and storing the results to avoid redundant calculations. This method guarantees an optimal solution but can be computationally more intensive than the greedy method.
+
+In summary, while both methods address the knapsack problem, the greedy method offers a faster, heuristic solution, whereas dynamic programming ensures an optimal solution but at a potentially higher computational cost.","9, 31, 40, 67, 79, 138",28.711,196.62,,,,
+14,hard,"In which courses are Bayesian Networks taught, and in which units?","Introduction to Artificial Intelligence (AD402PC), Unit V, and Machine Learning (AD602PC), Unit V.",,"Bayesian Networks are taught in the following courses and units:
+
+1. AD625PE: DATA WAREHOUSING AND BUSINESS INTELLIGENCE (UNIT - IV)
+2. AD402PC: INTRODUCTION TO ARTIFICIAL INTELLIGENCE (UNIT - V)
+3. AD602PC: MACHINE LEARNING (UNIT - V)
+
+These courses cover Bayesian Networks under the units: Quantifying Uncertainty, Probabilistic Reasoning, and various aspects of Machine Learning.","3, 13, 54, 74, 89, 98, 104",24.292,197.5,,,,
+15,hard,Which dimensionality reduction methods are listed in the Machine Learning course?,"Linear Discriminant Analysis, Principal Component Analysis, Factor Analysis, Independent Component Analysis, Locally Linear Embedding and Isomap (Unit IV).",,"The dimensionality reduction methods listed in the Machine Learning course (AD602PC) are:
+
+1. Linear Discriminant Analysis
+2. Principal Component Analysis
+3. Factor Analysis
+4. Independent Component Analysis
+5. Locally Linear Embedding
+6. Isomap
+7. Least Squares Optimization
+8. Locally Linear Embedding
+9. Isomap
+10. Least Squares Optimization
+
+These methods are covered under the Dimensionality Reduction section of the Machine Learning unit.","89, 101",18.768,197.66,,,,
+16,hard,What are the prerequisites for Operating Systems?,"A course on Computer Programming and Data Structures, and a course on Computer Organization and Architecture.",,"The prerequisites for the AD404PC: OPERATING SYSTEMS course are:
+1. A course on “Computer Programming and Data Structures”.
+2. A course on “Computer Organization and Architecture” [Page 58 | Chunk 305].
+
+Additionally, the course also requires knowledge of the components of computers and their respective roles in computing [Page 58 | Chunk 306].","14, 58, 59, 62",16.457,195.48,,,,
+17,hard,Which privacy preservation techniques are introduced in Unit I of Federated Machine Learning?,"Secure Multi-Party Computation, Homomorphic Encryption and Differential Privacy.",,"Privacy Preservation Techniques introduced in Unit I of Federated Machine Learning (AD852PE) include:
+
+1. Secure Multi-Party Computation
+2. Homomorphic Encryption
+3. Differential Privacy
+
+These techniques are discussed under the categories of Privacy-Preserving Machine Learning and Privacy Threat Models in Unit I, specifically on pages 132 | Chunk 771.","89, 132, 133",20.401,195.56,,,,
+18,hard,Which collision resolution techniques are covered in Data Structures?,"Separate chaining and open addressing (linear probing, quadratic probing, double hashing). Unit II also covers rehashing and extendible hashing.",,"The collision resolution techniques covered in Data Structures are:
+
+1. Separate Chaining
+2. Linear Probing
+3. Quadratic Probing
+4. Double Hashing
+5. Rehashing
+6. Extendible Hashing","13, 43, 67, 92",17.414,195.76,,,,
+19,hard,"Which normal forms are covered in DBMS, and in which unit?","First, Second, Third, BCNF, Fourth and Fifth normal forms, under Schema Refinement in Unit III.",,"The normal forms covered in DBMS are First Normal Form (1NF), Second Normal Form (2NF), Third Normal Form (3NF), and Boyce-Codd Normal Form (BCNF). These are covered in AD403PC Unit - III.","13, 39, 40, 53, 56, 104",20.939,195.88,,,,
+20,hard,Which elective group does Cloud Computing belong to?,"The elective list places Cloud Computing (AD743PE) under Professional Elective-IV, but its detailed syllabus heading says Professional Elective-III. The document is inconsistent; the course structure list indicates PE-IV.",,Cloud Computing belongs to the Professional Elective - III group.,"4, 118",9.052,196.25,,,,
+21,out_of_scope,What is the tuition fee for the B.Tech AI & DS programme?,The curriculum document does not give fee information. Please check with the college or university office.,NA,I could not find the answer in the provided context regarding the tuition fee for the B.Tech AI & DS programme. The document does not contain information on tuition fees.,"9, 62, 98, 122",12.571,195.91,,,,
+22,out_of_scope,Who is the faculty member teaching Machine Learning this semester?,The curriculum document does not name the teaching faculty. Please check with your department.,NA,"Based on the provided document evidence, the faculty members teaching Machine Learning this semester are:
+
+1. Stephen Marsland for AD611OE: Fundamentals of AI (Textbook: ""Machine Learning – An Algorithmic Perspective, Second Edition"" by Stephen Marsland)
+2. Tom M. Mitchell for AD602PC: MACHINE LEARNING (Textbook: ""Machine Learning"" by Tom M. Mitchell)
+3. Jason Bell for AD604PC: MACHINE LEARNING LAB (Textbook: ""Machine learning – Hands on for Developers and Technical Professionals"" by Jason Bell)
+
+Additionally, the course AD602PC: MACHINE LEARNING is taught by an unspecified faculty member, as indicated by the course details on Page 89.
+
+Sources:
+- [Page 4 | Chunk 25]
+- [Page 89 | Chunk 480]
+- [Page 101 | Chunk 565]
+- [Page 89 | Chunk 473]
+- [Page 89 | Chunk 472]
+- [Page 101 | Chunk 567]
+- [Page 89 | Chunk 475]
+- [Page 89 | Chunk","4, 89, 101",31.151,196.38,,,,
+23,out_of_scope,What is the Unit III syllabus of the Deep Learning course?,"This curriculum does not include a Deep Learning course, so I can't give its syllabus. A related course is Machine Learning (AD602PC), which covers multi-layer perceptrons and back-propagation in Unit II.",NA,"The provided document does not explicitly list a Unit III syllabus for the Deep Learning course (AD602PC: MACHINE LEARNING). However, based on the available information, we can infer that the course (AD602PC: MACHINE LEARNING) covers various aspects of machine learning, including supervised, unsupervised, and semi-supervised learning, algorithms for building classifiers, evolutionary computing algorithms, and ensembling techniques to enhance classification accuracy. The course also emphasizes understanding the principles of these algorithms using Python.","13, 89, 98, 101, 122, 126, 132",23.814,196.05,,,,
+24,out_of_scope,What is the average placement package for AI & DS graduates?,The curriculum document has no placement or salary information.,NA,I could not find the answer in the provided context. The document does not contain information regarding the average placement package for AI & DS graduates.,"18, 51, 67, 98, 122, 124",22.179,196.39,,,,
+25,out_of_scope,When will the III Year II Semester end exams be held?,The curriculum document does not include an exam timetable. Please check the official JNTUH academic calendar or exam notifications.,NA,"The III Year II Semester exams for the following courses will be held:
+
+1. MC609: ENVIRONMENTAL SCIENCE (L3 T0 P0 C0)
+2. AD623PE: PATTERN RECOGNITION (L3 T0 P3 C0)
+3. AD602PC: MACHINE LEARNING (L3 T0 P3 C0)
+4. AD625PE: DATA WAREHOUSING AND BUSINESS INTELLIGENCE (L3 T0 P3 C0)
+5. AD624PE: COMPUTER VISION AND ROBOTICS (L3 T0 P3 C0)
+6. AD604PC: MACHINE LEARNING LAB (L0 T3 P1.5 C0)
+7. AD606PC: UI DESIGN-FLUTTER (L0 T0 P4 C2)
+8. AD612OE: MACHINE LEARNING BASICS (L3 T0 P3 C0)
+
+These exams are scheduled for the III Year II Semester, as indicated by their respective course codes and semester/year designations (B.Tech. III Year II Sem.).","89, 93, 94, 96, 100, 101, 103, 104",25.611,196.5,,,,
